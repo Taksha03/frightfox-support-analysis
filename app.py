@@ -141,7 +141,7 @@ with row1_col1:
         labels={'agent_id': 'Agent', 'sla_breached': 'SLA Breach Rate (%)'}
     )
     fig1.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
-    st.plotly_chart(fig1, use_container_width=True)
+    st.plotly_chart(fig1, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
@@ -159,7 +159,7 @@ with row1_col2:
         labels={'priority': 'Priority', 'resolution_time_hours': 'Hours'}
     )
     fig2.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0), showlegend=False)
-    st.plotly_chart(fig2, use_container_width=True)
+    st.plotly_chart(fig2, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
@@ -181,7 +181,7 @@ with row2_col1:
         labels={'region': 'Region', 'sla_breached': 'SLA Breach Rate (%)'}
     )
     fig3.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
@@ -199,7 +199,7 @@ with row2_col2:
         labels={'category': 'Ticket Category', 'sla_breached': 'SLA Breach Rate (%)'}
     )
     fig4.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
-    st.plotly_chart(fig4, use_container_width=True)
+    st.plotly_chart(fig4, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
@@ -222,7 +222,7 @@ with row3_col1:
         color_discrete_sequence=px.colors.qualitative.Pastel
     )
     fig5.update_layout(template='plotly_white', font=dict(color='#1E293B'), margin=dict(l=0, r=0, t=30, b=0))
-    st.plotly_chart(fig5, use_container_width=True)
+    st.plotly_chart(fig5, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
@@ -242,7 +242,7 @@ with row3_col2:
         labels={'csat_score': 'CSAT Rating (1-5)', 'count': 'Number of Tickets'}
     )
     fig6.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
-    st.plotly_chart(fig6, use_container_width=True)
+    st.plotly_chart(fig6, use_container_width=True, theme=None)
     
     st.markdown("""
     <div class='insight-box'>
