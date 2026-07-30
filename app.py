@@ -32,6 +32,14 @@ st.markdown("""
         transform: translateY(-5px);
         box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
     }
+    /* Force text color on metrics for compatibility with dark/light themes */
+    div[data-testid="metric-container"] label, 
+    div[data-testid="metric-container"] div, 
+    div[data-testid="metric-container"] p, 
+    div[data-testid="stMetricLabel"], 
+    div[data-testid="stMetricValue"] {
+        color: #1E293B !important;
+    }
     
     /* Headers */
     h1, h2, h3 {
