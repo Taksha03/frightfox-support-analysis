@@ -4,7 +4,7 @@
 This repository contains my submission for the FreightFox Data Analyst assignment. 
 The objective of this project is to analyze ticket-level customer support data to identify SLA bottlenecks, evaluate agent performance, and resolve data quality issues.
 
-**Live Dashboard:** [Link to Deployed Dashboard]
+**Live Dashboard:** [https://frightfox-support-analysis-kcmwdtg9vxvyl5smfefxvv.streamlit.app/]
 
 ## 🚀 Key Business Findings
 - **Systemic SLA Breaches:** The overall SLA breach rate is ~65%, uniformly distributed across all categories and regions.
