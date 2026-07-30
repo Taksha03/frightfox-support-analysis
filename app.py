@@ -140,7 +140,7 @@ with row1_col1:
         color='sla_breached', color_continuous_scale='Reds',
         labels={'agent_id': 'Agent', 'sla_breached': 'SLA Breach Rate (%)'}
     )
-    fig1.update_layout(plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
+    fig1.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
     st.plotly_chart(fig1, use_container_width=True)
     
     st.markdown("""
@@ -158,7 +158,7 @@ with row1_col2:
         color_discrete_sequence=['#EF4444', '#F97316', '#3B82F6', '#10B981'],
         labels={'priority': 'Priority', 'resolution_time_hours': 'Hours'}
     )
-    fig2.update_layout(plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0), showlegend=False)
+    fig2.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0), showlegend=False)
     st.plotly_chart(fig2, use_container_width=True)
     
     st.markdown("""
@@ -180,7 +180,7 @@ with row2_col1:
         color='sla_breached', color_continuous_scale='Blues',
         labels={'region': 'Region', 'sla_breached': 'SLA Breach Rate (%)'}
     )
-    fig3.update_layout(plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
+    fig3.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
     st.plotly_chart(fig3, use_container_width=True)
     
     st.markdown("""
@@ -198,7 +198,7 @@ with row2_col2:
         color='sla_breached', color_continuous_scale='Purples',
         labels={'category': 'Ticket Category', 'sla_breached': 'SLA Breach Rate (%)'}
     )
-    fig4.update_layout(plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
+    fig4.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
     st.plotly_chart(fig4, use_container_width=True)
     
     st.markdown("""
@@ -221,7 +221,7 @@ with row3_col1:
         top_cust, values='count', names='customer_id', hole=0.4,
         color_discrete_sequence=px.colors.qualitative.Pastel
     )
-    fig5.update_layout(margin=dict(l=0, r=0, t=30, b=0))
+    fig5.update_layout(template='plotly_white', font=dict(color='#1E293B'), margin=dict(l=0, r=0, t=30, b=0))
     st.plotly_chart(fig5, use_container_width=True)
     
     st.markdown("""
@@ -241,7 +241,7 @@ with row3_col2:
         color='csat_score', color_continuous_scale='Viridis',
         labels={'csat_score': 'CSAT Rating (1-5)', 'count': 'Number of Tickets'}
     )
-    fig6.update_layout(plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
+    fig6.update_layout(template='plotly_white', font=dict(color='#1E293B'), plot_bgcolor='rgba(0,0,0,0)', paper_bgcolor='rgba(0,0,0,0)', margin=dict(l=0, r=0, t=30, b=0))
     st.plotly_chart(fig6, use_container_width=True)
     
     st.markdown("""
